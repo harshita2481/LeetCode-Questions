@@ -350,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/harshita2481/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/harshita2481/LeetCode-Questions/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/harshita2481/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/harshita2481/LeetCode-Questions/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Enumeration
@@ -417,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/harshita2481/LeetCode-Questions/tree/master/0070-climbing-stairs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/harshita2481/LeetCode-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
